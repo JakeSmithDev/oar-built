@@ -1,0 +1,8 @@
+:root { color-scheme: light; font: 100%/1.65 system-ui,sans-serif; color: #181649; background: #f6f5ff; }
+body { margin: 0; }
+header,main,footer { max-width: 43rem; margin: auto; padding: 1rem clamp(1rem,4vw,3rem); }
+header { display:flex; flex-wrap:wrap; gap:.75rem 1.5rem; }
+main { background:#fff; border-block:1px solid #d8d5f2; }
+h1,h2 { line-height:1.25; }
+a { color:#3e2a8e; text-underline-offset:.18em; overflow-wrap:anywhere; }
+a:focus-visible { outline:3px solid #81410d; outline-offset:3px; }
